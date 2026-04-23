@@ -5,7 +5,7 @@ This project demonstrates how to correctly apply feature scaling using StandardS
 
 ---
 
-##  Objective
+## 🎯 Objective
 - Create dataset using pandas
 - Split data into training and testing sets
 - Apply feature scaling correctly using StandardScaler
@@ -13,7 +13,7 @@ This project demonstrates how to correctly apply feature scaling using StandardS
 
 ---
 
-##  Tools & Technologies
+## 🛠️ Tools & Technologies
 - Python 
 - Pandas
 - Scikit-learn
